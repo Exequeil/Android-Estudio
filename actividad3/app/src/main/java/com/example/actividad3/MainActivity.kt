@@ -12,7 +12,7 @@ import androidx.appcompat.app.AppCompatActivity
 class MainActivity : AppCompatActivity() {
 
     // Credenciales válidas (hardcodeadas)
-    private val usuarioCorrecto = "admin"
+    private val usuarioCorrecto = "mauro"
     private val passwordCorrecto = "1234"
 
     // Contador de intentos
